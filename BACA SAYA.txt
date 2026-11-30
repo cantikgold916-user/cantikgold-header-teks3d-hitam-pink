@@ -1,0 +1,37 @@
+SET HEADER LIVE NO. 42 - TEKS 3D, HITAM PINK CYAN
+12.12 CHAMPION SALE x CANTIKGOLD
+=====================================================
+
+PILIH SATU IKUT KEPERLUAN
+-------------------------
+1. Header_No42_Bergerak_PenuhSkrin_1080x1920.html   <- PALING SENANG
+   Versi bergerak, saiz penuh skrin. Header dah diletak dalam safe zone.
+   TikTok LIVE Studio: tambah "Link Source", pilih fail ini, saiz 1080 x 1920. Siap, tak perlu laras.
+
+2. Header_No42_Bergerak_1080x440.html
+   Versi bergerak, jalur header sahaja, dengan 140 px ruang kosong di atas untuk laras.
+   Link Source saiz 1080 x 440, letak 110 px dari atas skrin (boleh naik turun ikut keselesaan).
+
+3. Overlay_No42_PenuhSkrin_1080x1920.png
+   Versi static (tak bergerak), penuh skrin, dah dalam safe zone. Tambah sebagai gambar penuh skrin.
+
+4. Header_No42_Static_2160x880.png
+   Versi static jalur header sahaja (resolusi tinggi). Untuk poster, video atau susun sendiri.
+
+GERAKAN DALAM VERSI HTML (berulang tanpa henti)
+-----------------------------------------------
+- 12.12 3D terapung naik turun perlahan
+- Titik merah LIVE NOW berdenyut
+
+PENTING
+-------
+- Fail HTML mesti duduk bersama folder "fon" dan fail "tiktok.png". Jangan pisahkan.
+- Fon disimpan dalam folder, jadi HTML jalan tanpa internet.
+- Kali pertama dibuka, tulisan mungkin ambil 1-2 saat untuk muncul.
+
+SAFE ZONE
+---------
+- SafeZone_Panduan_TikTokLIVE_1080x1920.png : panduan zon (merah = UI TikTok, hijau = zon selamat header).
+- Mockup_No42_DenganZon.jpg / Mockup_No42_TanpaZon.jpg : gambaran atas skrin live.
+- Tulisan header berada pada y 276 - 408 px, kiri kanan x 116 - 965 px.
+- Ukuran zon UI TikTok ialah ANGGARAN, bukan angka rasmi TikTok. Semak dengan tangkapan skrin live sebenar.

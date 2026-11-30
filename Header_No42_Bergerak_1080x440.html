@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Idea 21-30 static - gaya app</title>
+<style>
+/* 10 gaya "kempen app" (rata, tebal, terang) untuk header LIVE 12.12 Champion Sale x CANTIKGOLD.
+   Setiap .h = 1080 x 380 (80 px atas kosong, bawah pudar). Warna: --c1..3 latar, --ol..--olc aksen, --k2 aksen kedua, --putih teks. */
+@font-face{font-family:Mont;src:url(fon/Montserrat.ttf);font-weight:100 900}
+:root{--c1:#ff5a2a;--c2:#ee3d1d;--c3:#c62a10;--ol:#ffd23f;--ol2:#ffb800;--ol3:#b77a00;--olc:#fff4c2;--k2:#ffffff;--putih:#ffffff;
+  --pudar:linear-gradient(180deg,#000 0%,#000 64%,rgba(0,0,0,.5) 83%,transparent 100%)}
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;background:transparent}
+.h{position:relative;width:1080px;height:380px;overflow:hidden}
+.bg{position:absolute;inset:0;-webkit-mask-image:var(--pudar);mask-image:var(--pudar);background:linear-gradient(135deg,var(--c1),var(--c2) 55%,var(--c3))}
+.tt{height:34px}
+.f9{font-family:Mont,sans-serif;font-weight:900}
+.live{display:inline-flex;align-items:center;gap:10px;padding:10px 22px 10px 16px;border-radius:999px;background:var(--putih);
+  font:900 16px/1 Mont,sans-serif;letter-spacing:3px;color:var(--c3);box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.live i{width:10px;height:10px;border-radius:50%;background:#ff2d55;box-shadow:0 0 0 4px rgba(255,45,85,.25)}
+
+/* 21 GLITCH (gaya TikTok) */
+.h21 .bg{background:radial-gradient(90% 120% at 50% 40%,var(--c2),var(--c3))}
+.h21 .isi{position:absolute;left:0;right:0;top:104px;display:flex;align-items:center;justify-content:center;gap:28px}
+.h21 .g{position:relative;font:900 120px/1 Mont,sans-serif;color:#fff;letter-spacing:-3px;text-shadow:-5px -3px 0 var(--ol),5px 3px 0 var(--k2)}
+.h21 .kn{display:flex;flex-direction:column;gap:12px}
+.h21 .cs{font:900 44px/1 Mont,sans-serif;color:#fff;letter-spacing:1px;text-shadow:-3px -2px 0 var(--ol),3px 2px 0 var(--k2)}
+.h21 .cg{font:500 28px/1 Mont,sans-serif;color:#fff;letter-spacing:8px;display:flex;align-items:center;gap:12px}
+.h21 .live{background:var(--ol);color:#fff;box-shadow:4px 4px 0 var(--k2)}
+
+/* 22 FLAT CIP (gaya Grab) */
+.h22 .isi{position:absolute;left:100px;top:108px}
+.h22 .r1{display:flex;align-items:center;gap:16px}
+.h22 .cip{background:var(--putih);color:var(--c3);border-radius:22px;padding:10px 24px;font:900 84px/1 Mont,sans-serif;letter-spacing:-2px;box-shadow:0 8px 0 rgba(0,0,0,.15)}
+.h22 .cs{font:900 52px/1 Mont,sans-serif;color:var(--putih);letter-spacing:-1px;line-height:.95}
+.h22 .r2{display:flex;align-items:center;gap:14px;margin-top:20px;font:700 26px/1 Mont,sans-serif;color:var(--putih);letter-spacing:3px}
+.h22 .bulat{position:absolute;right:-60px;top:70px;width:300px;height:300px;border-radius:50%;background:var(--ol);opacity:.9}
+.h22 .bulat2{position:absolute;right:150px;top:210px;width:90px;height:90px;border-radius:50%;background:var(--olc);opacity:.6}
+.h22 .live{position:absolute;right:120px;top:150px;transform:rotate(-6deg)}
+
+/* 23 BAUCAR (gaya Shopee) */
+.h23 .baucar{position:absolute;top:110px;height:140px;border-radius:14px;background:var(--putih);display:flex;box-shadow:0 8px 0 rgba(0,0,0,.15);
+  -webkit-mask:radial-gradient(12px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(12px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat;
+  mask:radial-gradient(12px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(12px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
+.h23 .b1{left:110px;width:560px}
+.h23 .b1 .kiri{width:200px;background:linear-gradient(135deg,var(--ol),var(--ol2));display:flex;align-items:center;justify-content:center;font:900 62px/1 Mont,sans-serif;color:var(--c3);letter-spacing:-2px;border-radius:14px 0 0 14px}
+.h23 .b1 .kanan{flex:1;border-left:3px dashed var(--c1);display:flex;flex-direction:column;justify-content:center;padding-left:24px;gap:8px}
+.h23 .b1 .kanan b{font:900 34px/1 Mont,sans-serif;color:var(--c3)}
+.h23 .b1 .kanan span{font:600 18px/1 Mont,sans-serif;color:var(--c2);letter-spacing:5px;display:flex;align-items:center;gap:8px}
+.h23 .b1 .kanan img{height:20px;filter:invert(1) brightness(.3)}
+.h23 .b2{left:700px;width:270px;background:linear-gradient(135deg,var(--ol),var(--ol2));flex-direction:column;align-items:center;justify-content:center;gap:12px;transform:rotate(4deg)}
+.h23 .b2 b{font:900 22px/1 Mont,sans-serif;color:var(--c3);letter-spacing:3px}
+.h23 .konfeti{position:absolute;inset:0;background:
+  radial-gradient(circle,var(--olc) 0 4px,transparent 5px) 40px 30px/130px 90px,
+  radial-gradient(circle,var(--ol) 0 3px,transparent 4px) 90px 70px/170px 110px;opacity:.55;-webkit-mask-image:var(--pudar);mask-image:var(--pudar)}
+
+/* 24 BLOB (gaya Foodpanda) */
+.h24 .blob{position:absolute;border-radius:58% 42% 55% 45%/48% 60% 40% 52%;background:var(--ol);opacity:.95}
+.h24 .isi{position:absolute;left:0;right:0;top:100px;display:flex;flex-direction:column;align-items:center}
+.h24 .n{font:900 100px/1 Mont,sans-serif;color:var(--putih);letter-spacing:-3px;transform:rotate(-4deg);text-shadow:0 6px 0 rgba(0,0,0,.15)}
+.h24 .r{display:flex;align-items:center;gap:16px;margin-top:4px;transform:rotate(-2deg)}
+.h24 .cs{font:900 34px/1 Mont,sans-serif;color:var(--c3);background:var(--putih);padding:8px 18px;border-radius:14px}
+.h24 .cg{font:800 24px/1 Mont,sans-serif;color:var(--putih);letter-spacing:4px}
+.h24 .live{position:absolute;right:110px;top:120px;transform:rotate(8deg)}
+
+/* 25 TIMBUNAN CIP */
+.h25 .tumpuk{position:absolute;left:0;right:0;top:100px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.h25 .b{display:inline-flex;align-items:center;gap:14px;border-radius:999px;padding:10px 28px;font:900 30px/1 Mont,sans-serif;letter-spacing:2px;box-shadow:0 6px 0 rgba(0,0,0,.15)}
+.h25 .b1{background:var(--putih);color:var(--c3);font-size:56px;padding:10px 34px;transform:rotate(-3deg)}
+.h25 .b2{background:var(--ol);color:var(--c3);transform:rotate(2deg)}
+.h25 .b3{background:var(--c3);color:var(--putih);font-weight:600;letter-spacing:6px;font-size:22px;transform:rotate(-1deg)}
+.h25 .live{position:absolute;right:140px;top:200px}
+.h25 .tt3{position:absolute;left:170px;top:140px;height:60px}
+
+/* 26 TEKS 3D */
+.h26 .isi{position:absolute;left:0;right:0;top:92px;display:flex;flex-direction:column;align-items:center}
+.h26 .n3{font:900 104px/1 Mont,sans-serif;letter-spacing:-2px;color:var(--putih);
+  text-shadow:1px 1px 0 var(--ol2),2px 2px 0 var(--ol2),3px 3px 0 var(--ol2),4px 4px 0 var(--ol2),5px 5px 0 var(--ol2),6px 6px 0 var(--ol3),7px 7px 0 var(--ol3),8px 8px 0 var(--ol3),10px 14px 18px rgba(0,0,0,.35)}
+.h26 .r{display:flex;align-items:center;gap:18px;margin-top:6px}
+.h26 .cs{font:900 36px/1 Mont,sans-serif;color:var(--ol);letter-spacing:2px;text-shadow:3px 3px 0 var(--ol3)}
+.h26 .cg{font:700 24px/1 Mont,sans-serif;color:var(--putih);letter-spacing:5px}
+
+/* 27 KOLAJ PELEKAT */
+.h27 .p{position:absolute;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.h27 .p1{left:120px;top:110px;width:170px;height:170px;border-radius:50%;background:var(--putih);border:8px solid var(--ol);transform:rotate(-12deg);flex-direction:column}
+.h27 .p1 b{font:900 50px/1 Mont,sans-serif;color:var(--c3);letter-spacing:-2px}
+.h27 .p1 small{font:900 14px/1 Mont,sans-serif;color:var(--c2);letter-spacing:4px;margin-top:4px}
+.h27 .p2{left:320px;top:128px;padding:14px 26px;border-radius:14px;background:var(--ol);transform:rotate(4deg);font:900 46px/1 Mont,sans-serif;color:var(--c3)}
+.h27 .p3{left:340px;top:208px;padding:10px 20px;border-radius:10px;background:var(--putih);transform:rotate(-3deg);font:800 22px/1 Mont,sans-serif;color:var(--c3);letter-spacing:5px;gap:10px}
+.h27 .p3 img{height:22px;filter:invert(1) brightness(.3)}
+.h27 .live{position:absolute;left:790px;top:196px;transform:rotate(-8deg);font-size:20px;padding:14px 28px 14px 20px}
+.h27 .bintang{position:absolute;left:900px;top:104px;width:70px;height:70px;background:var(--olc);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+
+/* 28 GRADIEN TERANG */
+.h28 .bg{background:radial-gradient(60% 90% at 15% 30%,var(--ol),transparent 60%),radial-gradient(60% 100% at 85% 70%,var(--k2),transparent 60%),linear-gradient(135deg,var(--c1),var(--c3))}
+.h28 .isi{position:absolute;left:0;right:0;top:110px;display:flex;align-items:center;justify-content:center;gap:26px}
+.h28 .n{font:900 116px/1 Mont,sans-serif;color:#fff;letter-spacing:-4px}
+.h28 .kn{display:flex;flex-direction:column;gap:10px}
+.h28 .cs{font:900 40px/1 Mont,sans-serif;color:#fff}
+.h28 .cg{font:600 24px/1 Mont,sans-serif;color:#fff;letter-spacing:6px;opacity:.95;display:flex;gap:10px;align-items:center}
+.h28 .kilat{position:absolute;width:26px;height:26px;background:#fff;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
+
+/* 29 CHEVRON */
+.h29 .blok{position:absolute;left:0;top:0;bottom:0;width:430px;background:var(--ol);clip-path:polygon(0 0,100% 0,82% 100%,0 100%);-webkit-mask-image:var(--pudar);mask-image:var(--pudar)}
+.h29 .n{position:absolute;left:70px;top:118px;font:900 104px/1 Mont,sans-serif;color:var(--c3);letter-spacing:-4px}
+.h29 .chev{position:absolute;left:440px;top:140px;font:900 60px/1 Mont,sans-serif;color:var(--olc);letter-spacing:-12px;opacity:.9}
+.h29 .kanan{position:absolute;left:560px;top:122px}
+.h29 .cs{font:900 46px/1 Mont,sans-serif;color:var(--putih);letter-spacing:-.5px}
+.h29 .r{display:flex;align-items:center;gap:12px;margin-top:10px;font:600 24px/1 Mont,sans-serif;color:var(--putih);letter-spacing:6px}
+.h29 .live{margin-top:14px}
+
+/* 30 KAD NOTIFIKASI */
+.h30 .kad{position:absolute;left:150px;right:150px;top:108px;height:150px;border-radius:30px;background:rgba(255,255,255,.94);box-shadow:0 14px 30px rgba(0,0,0,.25);
+  display:flex;align-items:center;gap:24px;padding:0 30px}
+.h30 .ikon{width:96px;height:96px;border-radius:24px;background:linear-gradient(135deg,var(--c1),var(--c3));display:flex;align-items:center;justify-content:center;font:900 34px/1 Mont,sans-serif;color:#fff;letter-spacing:-1px;flex:none}
+.h30 .teks{flex:1}
+.h30 .atas{display:flex;justify-content:space-between;font:700 16px/1 Mont,sans-serif;color:#8a8a8a;letter-spacing:1px}
+.h30 .tj{font:900 36px/1.1 Mont,sans-serif;color:#1a1a1a;margin-top:8px}
+.h30 .tj em{font-style:normal;color:var(--c2)}
+.h30 .sub{font:600 20px/1 Mont,sans-serif;color:#555;margin-top:8px;display:flex;align-items:center;gap:8px}
+.h30 .sub i{width:10px;height:10px;border-radius:50%;background:#ff2d55}
+</style><style>:root{--c1:#1a1a1a;--c2:#0b0b0b;--c3:#000000;--ol:#fe2c55;--ol2:#d81b44;--ol3:#8a0f2a;--olc:#ffd0da;--k2:#25f4ee}.h{display:none}.h.h26{display:block}</style><style>/* No.42 Teks 3D, Hitam Pink Cyan. Design asal tidak diubah; hanya kedudukan + gerakan. */html,body{height:440px;overflow:hidden}.h.h26{position:absolute;left:0;top:60px;overflow:visible}.h.h26 .bg{top:-60px}.h26 .n3{animation:apung 3.2s ease-in-out infinite}@keyframes apung{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}.live i{animation:nadi 1.6s ease-out infinite}@keyframes nadi{0%{box-shadow:0 0 0 0 rgba(255,59,74,.7)}80%{box-shadow:0 0 0 8px rgba(255,59,74,0)}100%{box-shadow:0 0 0 0 rgba(255,59,74,0)}}.static *{animation:none!important}</style></head><body>
+
+<div class="h h21"><div class="bg"></div>
+  <div class="isi"><span class="g">12.12</span><div class="kn"><span class="cs">CHAMPION SALE</span>
+    <span class="cg"><img class="tt" src="tiktok.png" alt="" style="height:26px">&times; CANTIKGOLD</span><span><span class="live"><i></i>LIVE NOW</span></span></div></div>
+</div>
+
+<div class="h h22"><div class="bg"></div><div class="bulat"></div><div class="bulat2"></div>
+  <div class="isi"><div class="r1"><span class="cip">12.12</span><span class="cs">CHAMPION<br>SALE</span></div>
+    <div class="r2"><img class="tt" src="tiktok.png" alt="" style="height:26px">&times; CANTIKGOLD</div></div>
+  <span class="live"><i></i>LIVE NOW</span>
+</div>
+
+<div class="h h23"><div class="bg"></div><div class="konfeti"></div>
+  <div class="baucar b1"><div class="kiri">12.12</div><div class="kanan"><b>CHAMPION SALE</b><span><img src="tiktok.png" alt="">&times; CANTIKGOLD</span></div></div>
+  <div class="baucar b2"><b>JOM MASUK</b><span class="live"><i></i>LIVE NOW</span></div>
+</div>
+
+<div class="h h24"><div class="bg"></div>
+  <div class="blob" style="left:-60px;top:150px;width:300px;height:230px"></div>
+  <div class="blob" style="right:-40px;top:90px;width:260px;height:220px;background:var(--olc);opacity:.7"></div>
+  <div class="blob" style="left:300px;top:250px;width:120px;height:90px;background:var(--olc);opacity:.6"></div>
+  <div class="isi"><span class="n">12.12</span><div class="r"><span class="cs">CHAMPION SALE</span><span class="cg">&times; CANTIKGOLD</span></div></div>
+  <span class="live"><i></i>LIVE NOW</span>
+</div>
+
+<div class="h h25"><div class="bg"></div>
+  <img class="tt tt3" src="tiktok.png" alt="">
+  <div class="tumpuk"><span class="b b1">12.12</span><span class="b b2">CHAMPION SALE</span><span class="b b3">&times; CANTIKGOLD</span></div>
+  <span class="live"><i></i>LIVE NOW</span>
+</div>
+
+<div class="h h26"><div class="bg"></div>
+  <div class="isi"><span class="n3">12.12</span><div class="r"><img class="tt" src="tiktok.png" alt="" style="height:28px"><span class="cs">CHAMPION SALE</span><span class="cg">&times; CANTIKGOLD</span><span class="live"><i></i>LIVE NOW</span></div></div>
+</div>
+
+<div class="h h27"><div class="bg"></div>
+  <div class="p p1"><b>12.12</b><small>SALE</small></div>
+  <div class="p p2">CHAMPION SALE</div>
+  <div class="p p3"><img src="tiktok.png" alt="">&times; CANTIKGOLD</div>
+  <span class="live"><i></i>LIVE NOW</span><div class="bintang"></div>
+</div>
+
+<div class="h h28"><div class="bg"></div>
+  <div class="kilat" style="left:170px;top:110px"></div><div class="kilat" style="left:900px;top:220px;transform:scale(.7)"></div><div class="kilat" style="left:960px;top:120px;transform:scale(.5)"></div>
+  <div class="isi"><span class="n">12.12</span><div class="kn"><span class="cs">CHAMPION SALE</span><span class="cg"><img class="tt" src="tiktok.png" alt="" style="height:24px">&times; CANTIKGOLD</span><span><span class="live"><i></i>LIVE NOW</span></span></div></div>
+</div>
+
+<div class="h h29"><div class="bg"></div><div class="blok"></div>
+  <span class="n">12.12</span><span class="chev">&raquo;&raquo;&raquo;</span>
+  <div class="kanan"><div class="cs">CHAMPION SALE</div><div class="r"><img class="tt" src="tiktok.png" alt="" style="height:24px">&times; CANTIKGOLD</div><span class="live"><i></i>LIVE NOW</span></div>
+</div>
+
+<div class="h h30"><div class="bg"></div>
+  <div class="kad"><div class="ikon">CG</div>
+    <div class="teks"><div class="atas"><span>CANTIKGOLD · TIKTOK LIVE</span><span>sekarang</span></div>
+      <div class="tj">12.12 <em>Champion Sale</em> dah mula!</div>
+      <div class="sub"><i></i>LIVE NOW · Jom masuk sekarang</div></div></div>
+</div>
+<script>if(new URLSearchParams(location.search).has('static'))document.body.classList.add('static');</script></body></html>
